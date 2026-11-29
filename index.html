@@ -112,7 +112,7 @@ function layout(){
   cv.width = W*DPR; cv.height = H*DPR;
   s = Math.min(W/FRAME.w, H/FRAME.h);
   ox = (W - FRAME.w*s)/2; oy = (H - FRAME.h*s)/2;
-  ctrls.style.top = Math.min(H - 44, oy + 860*s) + 'px';
+  ctrls.style.top = Math.min(H - 44, oy + 788*s) + 'px';   // just under the ball's shadow, like the rock stack
 }
 const sx = x => ox + x*s, sy = y => oy + y*s;
 function placeTitle(){
